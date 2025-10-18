@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci",
+  "env": {
+    "NEXT_PUBLIC_SITE_NAME": "Google Sheets Proxy"
+  },
+  "build": {
+    "env": {
+      "GOOGLE_SHEETS_API_KEY": "@google-sheets-api-key",
+      "NEXT_PUBLIC_GOOGLE_MAPS_API_KEY": "@google-maps-api-key"
+    }
+  },
+  "preview": {
+    "env": {
+      "GOOGLE_SHEETS_API_KEY": "@google-sheets-api-key",
+      "NEXT_PUBLIC_GOOGLE_MAPS_API_KEY": "@google-maps-api-key"
+    }
+  }
+}
